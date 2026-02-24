@@ -1,6 +1,8 @@
-const app = require('./src/app')
-const connectDB = require("./src/db/db")
-connectDB()
+const app = require("./src/app")
+const connectdb = require("./src/db/db")
+
+connectdb()
+
 app.listen(3000,()=>{
-    console.log('server is running on port 3000')
-})
+    console.log('server is running on port 3000');
+});
